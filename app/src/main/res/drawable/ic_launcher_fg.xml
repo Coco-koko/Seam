@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 兩張截圖上下接起來，中間留一道縫 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#5B87F5"
+        android:pathData="M36,29 a5,5 0 0 1 5,-5 h26 a5,5 0 0 1 5,5 v23 h-36 z" />
+    <path
+        android:fillColor="#2E63E6"
+        android:pathData="M36,56 h36 v23 a5,5 0 0 1 -5,5 h-26 a5,5 0 0 1 -5,-5 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,32 h20 a1.5,1.5 0 0 1 0,3 h-20 a1.5,1.5 0 0 1 0,-3 z M42,39 h24 a1.5,1.5 0 0 1 0,3 h-24 a1.5,1.5 0 0 1 0,-3 z M42,46 h14 a1.5,1.5 0 0 1 0,3 h-14 a1.5,1.5 0 0 1 0,-3 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,62 h22 a1.5,1.5 0 0 1 0,3 h-22 a1.5,1.5 0 0 1 0,-3 z M42,69 h17 a1.5,1.5 0 0 1 0,3 h-17 a1.5,1.5 0 0 1 0,-3 z M42,76 h24 a1.5,1.5 0 0 1 0,3 h-24 a1.5,1.5 0 0 1 0,-3 z" />
+</vector>
